@@ -1,0 +1,77 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+*.manifest
+*.spec
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# PyInstaller
+*.spec
+build/
+dist/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Project specific
+# Large data files
+frames_resized/
+frames_resized.zip
+extracted_frames/
+downloads/
+local_test_samples/
+
+# Results and outputs
+*.csv
+hasil/
+
+# Temporary files
+*.log
+*.tmp
+/tmp/
+
+# Model cache (HuggingFace)
+.cache/
+models/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Claude specific
+.claude/
+
+# Archives and backups
+archive/
+backup/
+*_backup/
+*_old/
+
+# Large video files
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Compressed files (except requirements)
+*.zip
+*.tar.gz
+*.rar
+!requirements*.txt
